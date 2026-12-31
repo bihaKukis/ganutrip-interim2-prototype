@@ -22,6 +22,29 @@ Prototype Interim 2 merangkumi 3 use case:
 4. Buka `http://localhost/ganutrip-prototype/public`.
 5. Jika folder berada dalam `htdocs`, Apache document root boleh menghala terus ke folder `public`.
 
+## Cara tengok database
+
+1. Buka XAMPP Control Panel.
+2. Pastikan **MySQL** sudah start.
+3. Buka browser dan pergi ke:
+
+   `http://127.0.0.1/phpmyadmin`
+
+4. Klik database **ganutrip** di panel kiri.
+5. Klik table yang mahu dilihat:
+   - `users` — customer dan staff account
+   - `tour_packages` — package tour
+   - `bookings` — booking, status, receipt path dan review note
+6. Klik **Browse** untuk melihat row/data.
+7. Klik **Structure** untuk melihat column, primary key dan type.
+8. Klik **SQL** jika mahu jalankan query, contohnya:
+
+```sql
+SELECT reference_code, tour_date, passengers, status
+FROM bookings
+ORDER BY created_at DESC;
+```
+
 Credential demo:
 
 - Staff: `staff@ganutrip.test` / `password`
