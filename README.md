@@ -32,5 +32,28 @@ Password hash dalam `schema.sql` ialah hash demo standard; jika tidak sah, set s
 ## Catatan
 
 - Payment gateway sebenar tidak dilaksanakan; ini ialah prototaip.
-- Availability prototype menyokong kapasiti maksimum 12 tanpa jadual trip/boat penuh.
+- Availability prototype mengira seat yang direkodkan sebagai Pending Review atau Approved berdasarkan kapasiti package.
+- Payment QR dalam prototaip ialah placeholder; receipt boleh dimuat naik sebagai JPG/PNG.
 - Untuk submission Interim 2, dokumentasi dan evidence testing perlu dikemas kini berdasarkan implementation sebenar.
+
+## Source structure
+
+```text
+ganutrip-prototype/
+├── public/
+│   ├── assets/
+│   └── index.php
+├── src/
+│   ├── views/
+│   ├── bootstrap.php
+│   ├── config.php
+│   └── helpers.php
+└── schema.sql
+```
+
+## Demo accounts
+
+- Staff: `staff@ganutrip.test` / `password`
+- Customer: `customer@ganutrip.test` / `password`
+
+For a public demo, reset demo credentials before sharing and do not use real customer/receipt data.
